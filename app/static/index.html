@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080b16">
+  <meta name="description" content="AID VPN — быстрый и удобный VPN. Автоматическая выдача ключа в Telegram.">
+  <title>AID VPN — твой свободный интернет</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="AID VPN">
+      <span class="brand-mark"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M18 3 30 8v9c0 8-5 13-12 16C11 30 6 25 6 17V8l12-5Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="m12 19 4 4 8-10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span>AID<span>VPN</span></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Навигация"><a href="#plans">Тарифы</a><a href="#how">Как подключить</a><a href="#faq">Вопросы</a></nav>
+    <a class="button button-small button-ghost" id="support-link" href="https://t.me/your_support_username" target="_blank" rel="noopener">Поддержка <span>↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><i></i> СВОБОДА НАЧИНАЕТСЯ ЗДЕСЬ</div>
+        <h1>Интернет.<br><span>Без границ.</span></h1>
+        <p class="hero-text">Стабильный VPN для всего, что ты любишь. Один ключ — и ты на связи с миром.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#plans">Выбрать тариф <span>↗</span></a><a class="button button-ghost" href="#how">Как это работает</a></div>
+        <div class="hero-features"><span>✦ Мгновенная выдача</span><span>∞ Без лимита трафика</span><span>⌁ Для всех устройств</span></div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="planet"><div class="planet-glow"></div><svg viewBox="0 0 200 200"><defs><linearGradient id="shield" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a997ff"/><stop offset="1" stop-color="#5d48e8"/></linearGradient></defs><path d="M100 26 155 49v42c0 37-23 63-55 81-32-18-55-44-55-81V49l55-23Z" fill="url(#shield)" opacity=".95"/><path d="m72 103 20 20 40-52" fill="none" stroke="white" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="float-chip chip-speed"><span>↗</span><div><b>Высокая скорость</b><small>Для видео, игр и работы</small></div></div>
+        <div class="float-chip chip-safe"><i></i><span>Соединение защищено</span></div>
+        <div class="star star-1">✦</div><div class="star star-2">✧</div>
+      </div>
+    </section>
+
+    <section class="stats-strip"><div><b>1 клик</b><span>до подключения</span></div><i></i><div><b>24 / 7</b><span>доступ к сервису</span></div><i></i><div><b>0 ГБ</b><span>ограничений трафика</span></div></section>
+
+    <section class="section" id="plans">
+      <div class="section-heading"><div><span class="section-kicker">ПРОЗРАЧНЫЕ УСЛОВИЯ</span><h2>Твой тариф. <span>Твои правила.</span></h2></div><p>Без скрытых списаний и автопродлений.<br>Платишь только за нужный период.</p></div>
+      <div class="plans-grid" id="plans-grid"><div class="loading-card">Загружаем тарифы…</div></div>
+      <p class="payment-note"><span>★</span> Оплата Telegram Stars · Ключ придёт автоматически после оплаты</p>
+    </section>
+
+    <section class="section cabinet-section" id="cabinet">
+      <div class="section-heading"><div><span class="section-kicker">ВСЁ ПОД КОНТРОЛЕМ</span><h2>Личный <span>кабинет.</span></h2></div></div>
+      <div class="cabinet" id="cabinet-content">
+        <div class="cabinet-welcome"><div class="mini-logo">A</div><h3>Твой VPN всегда под рукой</h3><p>Открой эту страницу как Mini App в Telegram, чтобы увидеть подписку, получить ключ и управлять покупками.</p><a class="button button-primary" id="open-bot" href="https://t.me/aidvpn_bot" target="_blank" rel="noopener">Открыть в Telegram ↗</a></div>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="section-heading"><div><span class="section-kicker">ПРОЩЕ, ЧЕМ КАЖЕТСЯ</span><h2>Подключение за <span>3 шага.</span></h2></div></div>
+      <div class="steps">
+        <article class="step"><span class="step-number">01</span><div class="step-icon">◇</div><h3>Выбери тариф</h3><p>Месяц, три месяца или год — без автоматических продлений.</p></article>
+        <article class="step"><span class="step-number">02</span><div class="step-icon">↗</div><h3>Получи ключ</h3><p>После оплаты бот мгновенно пришлёт твою личную ссылку-подписку.</p></article>
+        <article class="step"><span class="step-number">03</span><div class="step-icon">✓</div><h3>Подключись</h3><p>Добавь ссылку в Hiddify, Happ или Streisand и включи VPN.</p></article>
+      </div>
+    </section>
+
+    <section class="section apps-section"><div class="apps-copy"><span class="section-kicker">НА ЛЮБОМ УСТРОЙСТВЕ</span><h2>Один ключ.<br><span>Все твои экраны.</span></h2><p>Телефон, ноутбук или планшет — выбери приложение для своей системы.</p></div><div class="app-list"><a href="https://hiddify.com/" target="_blank" rel="noopener"><b>Hiddify</b><span>iOS · Android · Windows · macOS · Linux</span><i>↗</i></a><a href="https://www.happ.su/" target="_blank" rel="noopener"><b>Happ</b><span>iOS · Android · Windows · macOS</span><i>↗</i></a><a href="https://github.com/SagerNet/sing-box" target="_blank" rel="noopener"><b>Sing-box</b><span>Android · iOS · Desktop</span><i>↗</i></a></div></section>
+
+    <section class="section faq-section" id="faq"><div class="section-heading"><div><span class="section-kicker">КОРОТКО О ВАЖНОМ</span><h2>Есть <span>вопросы?</span></h2></div></div><div class="faq-list">
+      <details><summary>Когда я получу VPN-ключ?<i>+</i></summary><p>Сразу после успешной оплаты. Бот создаст пользователя в панели Remnawave и отправит ссылку-подписку. Она также появится в личном кабинете.</p></details>
+      <details><summary>Что будет при повторной покупке?<i>+</i></summary><p>Новый ключ создавать не нужно: бот продлит срок текущей подписки. Если старая уже истекла, новый период начнётся со дня оплаты.</p></details>
+      <details><summary>Есть ли автоматические списания?<i>+</i></summary><p>Нет. Ты сам выбираешь, когда продлить подписку. Списаний без твоего подтверждения не будет.</p></details>
+      <details><summary>Не пришёл ключ после оплаты. Что делать?<i>+</i></summary><p>Напиши в поддержку и пришли номер заказа из чека или истории покупок. Оплаченный заказ сохраняется, администратор сможет повторить выдачу командой /retry.</p></details>
+    </div></section>
+
+    <section class="final-cta"><span class="section-kicker">ГОТОВ НАЧАТЬ?</span><h2>Твой интернет.<br><span>Твои правила.</span></h2><a class="button button-primary" href="#plans">Подключить AID VPN ↗</a></section>
+  </main>
+
+  <footer><a class="brand" href="#top"><span class="brand-mark">A</span><span>AID<span>VPN</span></span></a><p>Свобода — это когда всё работает.</p><div><a id="footer-support" href="https://t.me/your_support_username">Поддержка</a><a href="/legal/offer">Оферта</a><a href="/legal/privacy">Конфиденциальность</a></div><small>© <span id="year"></span> AID VPN</small></footer>
+  <nav class="mobile-nav" aria-label="Мобильная навигация"><a href="#top" class="active"><span>⌂</span>Главная</a><a href="#plans"><span>◇</span>Тарифы</a><a href="#cabinet"><span>▱</span>Мой VPN</a><a href="#how"><span>?</span>Помощь</a></nav>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
